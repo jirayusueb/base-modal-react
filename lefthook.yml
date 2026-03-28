@@ -1,0 +1,10 @@
+pre-commit:
+  jobs:
+    - name: typecheck
+      run: bun run typecheck
+    - name: lint
+      run: bun run lint
+    - name: format-check
+      run: bun run lint
+    - name: test
+      run: bun run test:coverage

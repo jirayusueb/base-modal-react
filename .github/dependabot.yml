@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      production:
+        update-types:
+          - "minor"
+          - "patch"
+      dev-dependencies:
+        update-types:
+          - "minor"
+          - "patch"

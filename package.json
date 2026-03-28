@@ -1,0 +1,35 @@
+{
+  "name": "base-modal-react-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun run --filter '*' build",
+    "dev": "bun run --filter '*' dev",
+    "test": "bun run --filter '*' test",
+    "test:coverage": "bun run --filter '*' test:coverage",
+    "lint": "oxlint packages/*/src/",
+    "format:check": "oxlint --fix packages/*/src/",
+    "typecheck": "bun run --filter '*' typecheck",
+    "check": "bun run typecheck && bun run lint && bun run test",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "bun run build && changeset publish",
+    "prepare": "lefthook install"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.0",
+    "@types/react": "^19.2.14",
+    "lefthook": "^2.0.0",
+    "oxlint": "^1.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  },
+  "packageManager": "bun@1.2.0",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

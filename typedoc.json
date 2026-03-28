@@ -1,0 +1,17 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPoints": [
+    "packages/base-modal-react-core/src/index.ts",
+    "packages/base-modal-antd/src/index.ts",
+    "packages/base-modal-mui/src/index.ts",
+    "packages/base-modal-bootstrap/src/index.ts",
+    "packages/base-modal-shadcn/src/index.ts"
+  ],
+  "out": "docs",
+  "name": "base-modal-react",
+  "readme": "README.md",
+  "includeVersion": true,
+  "categorizeByGroup": true,
+  "plugin": ["typedoc-plugin-markdown"],
+  "tsconfig": "tsconfig.json"
+}
