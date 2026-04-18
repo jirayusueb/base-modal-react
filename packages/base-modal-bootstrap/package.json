@@ -20,7 +20,7 @@
     "@base-modal-react/core": "workspace:*",
     "react": "^19.0.0",
     "tsdown": "^0.21.6",
-    "typescript": "^5.9.0",
+    "typescript": "^6.0.3",
     "vitest": "^3.0.0"
   },
   "scripts": {
